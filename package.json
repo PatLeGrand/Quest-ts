@@ -1,0 +1,13 @@
+{
+  "name": "rpg-ts",
+  "version": "1.0.0",
+  "description": "Jeu RPG pour apprendre TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "tsc && start index.html"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
